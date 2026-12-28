@@ -121,9 +121,20 @@ footer{color:#93a5cf!important}footer a{color:#a5f3fc}footer a:hover{color:#f0ab
 @keyframes auroraSpin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}#cursor-glow{display:none}}
 </style>
-</head>
+<style id="feed-pages">
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:28px;align-items:start}
+.feedbox{border-radius:26px;overflow:hidden;border:1px solid rgba(103,232,249,.4);background:rgba(2,8,23,.72);box-shadow:0 26px 70px rgba(0,0,0,.55),0 0 40px rgba(99,102,241,.25)}
+.feedbox iframe{width:100%;border:0;display:block;background:#fff}
+.fb iframe{height:820px}.ig iframe{height:640px}
+.live{display:inline-flex;gap:8px;align-items:center}.dot{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 14px #34d399;animation:pulse 1.8s infinite}
+nav a.active{color:#fff;text-shadow:0 0 14px rgba(103,232,249,.95)}
+.subnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.subnav a{padding:9px 18px;border-radius:999px;border:1px solid rgba(103,232,249,.45);background:rgba(255,255,255,.06);text-decoration:none;font-weight:800;color:#e0e7ff}
+.subnav a:hover,.subnav a.active{background:linear-gradient(90deg,rgba(6,182,212,.35),rgba(217,70,239,.35));color:#fff;box-shadow:0 0 22px rgba(34,211,238,.35)}
+.note{color:#a5b4fc;font-size:15px;text-align:center;margin-top:16px}
+</style></head>
 <body><div class="wrap">
-<header><a class="logo" href="index.html">✨ Magic Sentence <span>with Nadia</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="muse.html">Muse</a><a href="chatgpt.html" class=active>ChatGPT</a><a href="claude.html">Claude</a><a href="hanuman.html">Hanuman</a></nav></header>
+<header><a class="logo" href="index.html">✨ Magic Sentence <span>with Nadia</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="youtube.html" class=active>YouTube</a><a href="facebook.html">Facebook</a><a href="instagram.html">Instagram</a><a href="threads.html">Threads</a><a href="index.html#book">Book</a></nav></header><div class="subnav"><a href="youtube.html">▶ All YouTube</a><a href="muse.html">🤖 Muse</a><a href="chatgpt.html" class=active>💬 ChatGPT</a><a href="claude.html">✍️ Claude</a><a href="hanuman.html">🙏 Hanuman</a></div>
 <div class="hero"><span class="sparkle" style="top:12%;left:8%;font-size:22px">✦</span><span class="sparkle" style="top:20%;right:10%;font-size:17px;animation-delay:.8s">✦</span><span class="sparkle" style="bottom:16%;left:14%;font-size:15px;animation-delay:1.6s">✦</span>
 <div class="hero-inner"><span class="eyebrow">💬 ChatGPT · Easy AI</span><h1>ChatGPT for <span class="shine">Beginners</span></h1><p>Talk out loud, show your screen, and get simple answers step by step.</p>
 <a class="btn" href="https://youtube.com/playlist?list=PLCXmSRepN1wc">▶ Open full playlist</a><a class="btn ghost" href="index.html">← Back home</a></div></div>
@@ -131,8 +142,8 @@ footer{color:#93a5cf!important}footer a{color:#a5f3fc}footer a:hover{color:#f0ab
 <div class="player reveal"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLCXmSRepN1wc" title="ChatGPT for Beginners playlist" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></section>
 <section><div class="reveal"><p class="kicker">Start here</p><h2>Popular picks</h2></div><div class="grid"><article class="card reveal"><span class="icon" aria-hidden="true">🎤</span><h3>Talk Out Loud</h3><p>Voice mode that can even quiz you.</p><a href="https://youtube.com/playlist?list=PLCXmSRepN1wc">Watch in playlist <span class="arrow">→</span></a></article><article class="card reveal"><span class="icon" aria-hidden="true">📷</span><h3>Show What You See</h3><p>Use the camera in voice mode.</p><a href="https://youtube.com/playlist?list=PLCXmSRepN1wc">Watch in playlist <span class="arrow">→</span></a></article><article class="card reveal"><span class="icon" aria-hidden="true">🖥️</span><h3>Explain Any Screen</h3><p>Screen sharing explained simply.</p><a href="https://youtube.com/playlist?list=PLCXmSRepN1wc">Watch in playlist <span class="arrow">→</span></a></article><article class="card reveal"><span class="icon" aria-hidden="true">💰</span><h3>Compare Cost Per Month</h3><p>Bigger pack $8.75 vs $10 — which saves more?</p><a href="https://youtube.com/playlist?list=PLCXmSRepN1wc">Watch in playlist <span class="arrow">→</span></a></article></div></section>
 <section><div class="book reveal"><h2>First Steps — 150 Easy Steps</h2><p>By Jamie Steps · Paperback $23.99 · Kindle $9.99 · A video demo for every step.</p><a class="btn" href="https://www.amazon.com/dp/B0HXW7L8BC">Buy on Amazon →</a></div></section>
-<footer><p><a href="index.html">Home</a> · <a href="muse.html">Muse</a> · <a href="chatgpt.html">ChatGPT</a> · <a href="claude.html">Claude</a> · <a href="hanuman.html">Hanuman Chalisa</a></p>
-<p><a href="https://www.youtube.com/@MagicSentenceWithNadia">YouTube</a> · <a href="https://www.facebook.com/MagicSentenceWithNadia">Facebook</a> · <a href="https://www.instagram.com/muse.easy.lessons/">Instagram</a></p>
+<footer><p><a href="index.html">Home</a> · <a href="youtube.html">YouTube</a> · <a href="facebook.html">Facebook</a> · <a href="instagram.html">Instagram</a> · <a href="threads.html">Threads</a></p>
+<p><a href="muse.html">Muse</a> · <a href="chatgpt.html">ChatGPT</a> · <a href="claude.html">Claude</a> · <a href="hanuman.html">Hanuman Chalisa</a> · <a href="https://www.amazon.com/dp/B0HXW7L8BC">Book on Amazon</a></p>
 <p>Magic Sentence with Nadia · Easy AI for ages 6 to 90 · By Jamie Steps</p></footer>
 </div><script>(function(){var e=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){e.forEach(function(x){x.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});e.forEach(function(x){io.observe(x)})})();</script>
 

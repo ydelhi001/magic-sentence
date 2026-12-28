@@ -268,22 +268,24 @@ footer{color:#93a5cf!important}footer a{color:#a5f3fc}footer a:hover{color:#f0ab
   background:radial-gradient(circle,rgba(34,211,238,.16),rgba(168,85,247,.10) 42%,transparent 68%)}
 @keyframes auroraSpin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}#cursor-glow{display:none}}
+<style id="feed-pages">
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:28px;align-items:start}
+.feedbox{border-radius:26px;overflow:hidden;border:1px solid rgba(103,232,249,.4);background:rgba(2,8,23,.72);box-shadow:0 26px 70px rgba(0,0,0,.55),0 0 40px rgba(99,102,241,.25)}
+.feedbox iframe{width:100%;border:0;display:block;background:#fff}
+.fb iframe{height:820px}.ig iframe{height:640px}
+.live{display:inline-flex;gap:8px;align-items:center}.dot{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 14px #34d399;animation:pulse 1.8s infinite}
+nav a.active{color:#fff;text-shadow:0 0 14px rgba(103,232,249,.95)}
+.subnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.subnav a{padding:9px 18px;border-radius:999px;border:1px solid rgba(103,232,249,.45);background:rgba(255,255,255,.06);text-decoration:none;font-weight:800;color:#e0e7ff}
+.subnav a:hover,.subnav a.active{background:linear-gradient(90deg,rgba(6,182,212,.35),rgba(217,70,239,.35));color:#fff;box-shadow:0 0 22px rgba(34,211,238,.35)}
+.note{color:#a5b4fc;font-size:15px;text-align:center;margin-top:16px}
+</style>
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<header>
-  <div class="logo"><span class="wand" aria-hidden="true">✨</span> Magic Sentence <span>with Nadia</span></div>
-  <nav aria-label="Main">
-    <a href="#videos">Videos</a>
-    <a href="muse.html">Muse</a>
-    <a href="chatgpt.html">ChatGPT</a>
-    <a href="claude.html">Claude</a>
-    <a href="hanuman.html">Hanuman</a>
-    <a href="#book">Book</a>
-  </nav>
-</header>
+<header><a class="logo" href="index.html">✨ Magic Sentence <span>with Nadia</span></a><nav aria-label="Main"><a href="index.html" class=active>Home</a><a href="youtube.html">YouTube</a><a href="facebook.html">Facebook</a><a href="instagram.html">Instagram</a><a href="threads.html">Threads</a><a href="index.html#book">Book</a></nav></header>
 
 <div class="hero">
   <span class="sparkle" style="top:12%;left:8%;font-size:22px" aria-hidden="true">✦</span>
@@ -295,7 +297,7 @@ footer{color:#93a5cf!important}footer a{color:#a5f3fc}footer a:hover{color:#f0ab
     <h1>One <span class="shine">magic sentence.</span><br>Real life, done easier.</h1>
     <p>Easy AI for beginners — compare before you buy, plan trips, sort email, save money and finish daily tasks with Muse, ChatGPT and Claude.</p>
     <div class="hero-cta">
-      <a class="btn" href="https://www.youtube.com/@MagicSentenceWithNadia">▶ Watch free videos</a>
+      <a class="btn" href="youtube.html">▶ Watch free videos</a>
       <a class="btn ghost" href="https://www.amazon.com/dp/B0HXW7L8BC">Get the book</a>
     </div>
     <div class="demo" aria-label="Example magic sentences">
@@ -361,6 +363,17 @@ footer{color:#93a5cf!important}footer a{color:#a5f3fc}footer a:hover{color:#f0ab
   </div>
 </section>
 
+<section id="social">
+  <div class="reveal"><p class="kicker"><span class="live"><span class="dot"></span>Live everywhere</span></p>
+  <h2>Follow the live feeds</h2><p class="sub">New videos and posts appear on these pages automatically — pick your favourite app.</p></div>
+  <div class="grid">
+    <article class="card reveal"><span class="icon" aria-hidden="true">▶️</span><h3>YouTube</h3><p>All four playlists, live on one page.</p><a href="youtube.html">Open live feed <span class="arrow">→</span></a></article>
+    <article class="card reveal"><span class="icon" aria-hidden="true">👍</span><h3>Facebook</h3><p>Live timeline — Reels, videos and posts.</p><a href="facebook.html">Open live feed <span class="arrow">→</span></a></article>
+    <article class="card reveal"><span class="icon" aria-hidden="true">📸</span><h3>Instagram</h3><p>Latest Reels from @muse.easy.lessons.</p><a href="instagram.html">Open live feed <span class="arrow">→</span></a></article>
+    <article class="card reveal"><span class="icon" aria-hidden="true">🧵</span><h3>Threads</h3><p>Short daily magic sentences in words.</p><a href="threads.html">Open page <span class="arrow">→</span></a></article>
+  </div>
+</section>
+
 <section id="newsletter">
   <div class="news reveal">
     <p class="kicker">Free weekly</p>
@@ -375,15 +388,9 @@ footer{color:#93a5cf!important}footer a{color:#a5f3fc}footer a:hover{color:#f0ab
   </div>
 </section>
 
-<footer class="reveal">
-  <p>
-    <a href="muse.html">Muse</a> · <a href="chatgpt.html">ChatGPT</a> · <a href="claude.html">Claude</a> · <a href="hanuman.html">Hanuman Chalisa</a><br>
-    <a href="https://www.youtube.com/@MagicSentenceWithNadia">YouTube</a> ·
-    <a href="https://www.facebook.com/MagicSentenceWithNadia">Facebook</a> ·
-    <a href="https://www.instagram.com/muse.easy.lessons/">Instagram</a>
-  </p>
-  <p>Magic Sentence with Nadia · Easy AI for ages 6 to 90 · By Jamie Steps</p>
-</footer>
+<footer><p><a href="index.html">Home</a> · <a href="youtube.html">YouTube</a> · <a href="facebook.html">Facebook</a> · <a href="instagram.html">Instagram</a> · <a href="threads.html">Threads</a></p>
+<p><a href="muse.html">Muse</a> · <a href="chatgpt.html">ChatGPT</a> · <a href="claude.html">Claude</a> · <a href="hanuman.html">Hanuman Chalisa</a> · <a href="https://www.amazon.com/dp/B0HXW7L8BC">Book on Amazon</a></p>
+<p>Magic Sentence with Nadia · Easy AI for ages 6 to 90 · By Jamie Steps</p></footer>
 
 </div>
 <script>
